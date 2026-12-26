@@ -1,0 +1,375 @@
+
+.journey {
+  background: var(--bg-secondary);
+  overflow: hidden;
+}
+
+.journey-heading {
+  margin-bottom: 60px;
+}
+
+.journey-heading .section-heading {
+  margin-top: 20px;
+}
+
+.journey-heading .section-heading span {
+  color: var(--text-secondary);
+}
+
+.journey-heading > p {
+  max-width: 520px;
+  margin-top: 20px;
+  color: var(--text-secondary);
+  font-size: 14px;
+  line-height: 1.9;
+}
+
+.journey-layout {
+  display: grid;
+  grid-template-columns: 1.1fr 0.9fr;
+  gap: 65px;
+  align-items: start;
+}
+
+.journey-column-heading {
+  display: flex;
+  align-items: center;
+  gap: 13px;
+  margin-bottom: 35px;
+}
+
+.journey-heading-icon {
+  width: 43px;
+  height: 43px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--accent);
+  background: rgba(79, 124, 255, 0.1);
+  border-radius: 10px;
+}
+
+.journey-column-heading h3 {
+  color: var(--text-primary);
+  font-size: 18px;
+  font-weight: 600;
+}
+
+/* Experience timeline */
+
+.journey-timeline {
+  position: relative;
+  padding-left: 25px;
+}
+
+.journey-timeline-line {
+  position: absolute;
+  top: 7px;
+  bottom: 20px;
+  left: 5px;
+  width: 1px;
+  background: var(--border);
+}
+
+.journey-entry {
+  position: relative;
+  padding-bottom: 45px;
+}
+
+.journey-entry:last-child {
+  padding-bottom: 0;
+}
+
+.journey-entry-marker {
+  position: absolute;
+  top: 4px;
+  left: -25px;
+  width: 11px;
+  height: 11px;
+  background: var(--accent);
+  border: 3px solid var(--bg-secondary);
+  outline: 1px solid var(--accent);
+  border-radius: 50%;
+}
+
+.journey-entry-content {
+  padding: 25px;
+  background: var(--bg-card);
+  border: 1px solid var(--border);
+  border-radius: 11px;
+  transition: border-color 0.25s ease;
+}
+
+.journey-entry-content:hover {
+  border-color: rgba(79, 124, 255, 0.5);
+}
+
+.journey-entry-category {
+  display: block;
+  color: var(--accent);
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 1.4px;
+  margin-bottom: 13px;
+}
+
+.journey-entry-content h4 {
+  color: var(--text-primary);
+  font-size: 16px;
+  line-height: 1.5;
+  margin-bottom: 8px;
+}
+
+.journey-entry-date {
+  display: block;
+  color: #8290a8;
+  font-size: 11px;
+  margin-bottom: 17px;
+}
+
+.journey-entry-content > p {
+  color: var(--text-secondary);
+  font-size: 12px;
+  line-height: 1.9;
+}
+
+.journey-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 19px;
+}
+
+.journey-tags span {
+  padding: 7px 9px;
+  color: #b8c7e7;
+  background: rgba(79, 124, 255, 0.08);
+  border: 1px solid rgba(79, 124, 255, 0.12);
+  border-radius: 5px;
+  font-size: 10px;
+}
+
+/* Education */
+
+.education-card {
+  padding: 29px;
+  background: var(--bg-card);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  transition: border-color 0.25s ease;
+}
+
+.education-card:hover {
+  border-color: rgba(79, 124, 255, 0.5);
+}
+
+.education-card-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 35px;
+}
+
+.education-icon {
+  width: 49px;
+  height: 49px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--accent);
+  background: rgba(79, 124, 255, 0.1);
+  border-radius: 11px;
+}
+
+.education-status {
+  padding: 8px 11px;
+  color: #9bd8b4;
+  background: rgba(68, 175, 122, 0.09);
+  border: 1px solid rgba(68, 175, 122, 0.16);
+  border-radius: 20px;
+  font-size: 10px;
+  font-weight: 600;
+}
+
+.education-label {
+  display: block;
+  color: var(--accent);
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 1.4px;
+  margin-bottom: 13px;
+}
+
+.education-card h4 {
+  color: var(--text-primary);
+  font-size: 23px;
+  margin-bottom: 9px;
+}
+
+.education-institution {
+  color: var(--text-secondary);
+  font-size: 13px;
+  line-height: 1.8;
+}
+
+.education-divider {
+  height: 1px;
+  background: var(--border);
+  margin: 25px 0;
+}
+
+.education-details {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 15px;
+}
+
+.education-details span {
+  display: block;
+  color: #8290a8;
+  font-size: 9px;
+  font-weight: 600;
+  letter-spacing: 1px;
+  margin-bottom: 9px;
+}
+
+.education-details strong {
+  color: var(--text-primary);
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.education-description {
+  margin-top: 25px;
+  padding-top: 20px;
+  border-top: 1px solid var(--border);
+  color: var(--text-secondary);
+  font-size: 12px;
+  line-height: 1.9;
+}
+
+.education-note {
+  display: flex;
+  align-items: flex-start;
+  gap: 11px;
+  margin-top: 20px;
+  padding: 17px;
+  background: rgba(79, 124, 255, 0.055);
+  border: 1px solid rgba(79, 124, 255, 0.12);
+  border-radius: 9px;
+}
+
+.education-note-dot {
+  width: 7px;
+  height: 7px;
+  flex-shrink: 0;
+  margin-top: 6px;
+  background: var(--accent);
+  border-radius: 50%;
+}
+
+.education-note p {
+  color: var(--text-secondary);
+  font-size: 11px;
+  line-height: 1.8;
+}
+
+/* Bottom statement */
+
+.journey-bottom {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 30px;
+  margin-top: 85px;
+  padding: 35px;
+  background: #101a2b;
+  border: 1px solid var(--border);
+  border-radius: 12px;
+}
+
+.journey-bottom > div {
+  max-width: 600px;
+}
+
+.journey-bottom > div > span {
+  color: var(--accent);
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+}
+
+.journey-bottom h3 {
+  color: var(--text-primary);
+  font-size: 21px;
+  margin: 12px 0;
+}
+
+.journey-bottom p {
+  color: var(--text-secondary);
+  font-size: 12px;
+  line-height: 1.8;
+}
+
+.journey-bottom a {
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+  flex-shrink: 0;
+  padding: 13px 17px;
+  color: white;
+  background: var(--accent);
+  border-radius: 7px;
+  font-size: 12px;
+  font-weight: 600;
+  transition: background 0.25s ease;
+}
+
+.journey-bottom a:hover {
+  background: #3d69e8;
+}
+
+/* Responsive */
+
+@media (max-width: 950px) {
+  .journey-layout {
+    grid-template-columns: 1fr;
+    gap: 60px;
+  }
+}
+
+@media (max-width: 600px) {
+  .journey-heading {
+    margin-bottom: 42px;
+  }
+
+  .journey-entry-content {
+    padding: 20px;
+  }
+
+  .education-card {
+    padding: 22px;
+  }
+
+  .education-card h4 {
+    font-size: 20px;
+  }
+
+  .education-card-top {
+    align-items: flex-start;
+    flex-direction: column;
+    margin-bottom: 28px;
+  }
+
+  .journey-bottom {
+    align-items: flex-start;
+    flex-direction: column;
+    padding: 24px;
+    margin-top: 60px;
+  }
+
+  .journey-bottom h3 {
+    font-size: 19px;
+  }
+}

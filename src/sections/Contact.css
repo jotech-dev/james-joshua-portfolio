@@ -1,0 +1,252 @@
+
+.contact {
+  position: relative;
+  overflow: hidden;
+  background: var(--bg-secondary);
+}
+
+.contact-heading {
+  max-width: 650px;
+  margin-bottom: 65px;
+}
+
+.contact-heading .section-heading {
+  margin-top: 18px;
+}
+
+.contact-heading > p {
+  max-width: 510px;
+  margin-top: 22px;
+  color: var(--text-secondary);
+  font-size: 16px;
+  line-height: 1.9;
+}
+
+.contact-content {
+  display: grid;
+  grid-template-columns: 0.9fr 1.1fr;
+  gap: 75px;
+  align-items: start;
+}
+
+.contact-message {
+  padding-top: 15px;
+}
+
+.contact-eyebrow {
+  color: var(--accent);
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 1.8px;
+}
+
+.contact-message h3 {
+  margin-top: 22px;
+  color: var(--text-primary);
+  font-family: 'Manrope', sans-serif;
+  font-size: clamp(27px, 3vw, 38px);
+  font-weight: 700;
+  line-height: 1.4;
+  letter-spacing: -1.2px;
+}
+
+.contact-message > p {
+  max-width: 410px;
+  margin-top: 20px;
+  color: var(--text-secondary);
+  font-size: 14px;
+  line-height: 1.9;
+}
+
+.contact-availability {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  margin-top: 32px;
+  padding: 11px 15px;
+  border: 1px solid var(--border);
+  border-radius: 50px;
+  color: var(--text-secondary);
+  font-size: 12px;
+}
+
+.contact-availability-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: #36c98f;
+  box-shadow: 0 0 12px rgba(54, 201, 143, 0.4);
+}
+
+.contact-methods {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.contact-card {
+  position: relative;
+  display: flex;
+  align-items: flex-start;
+  gap: 18px;
+  padding: 23px;
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  background: var(--bg-card);
+  text-decoration: none;
+  transition:
+    border-color 0.3s ease,
+    transform 0.3s ease,
+    background 0.3s ease;
+}
+
+.contact-card:hover {
+  border-color: var(--accent);
+  background: rgba(79, 124, 255, 0.05);
+  transform: translateY(-3px);
+}
+
+.contact-card-icon {
+  display: flex;
+  flex-shrink: 0;
+  align-items: center;
+  justify-content: center;
+  width: 46px;
+  height: 46px;
+  border-radius: 10px;
+  background: rgba(79, 124, 255, 0.1);
+  color: var(--accent);
+}
+
+.contact-card-content {
+  flex: 1;
+}
+
+.contact-card-content h4 {
+  color: var(--text-primary);
+  font-family: 'Manrope', sans-serif;
+  font-size: 15px;
+  font-weight: 700;
+}
+
+.contact-card-content > p {
+  margin-top: 6px;
+  color: var(--text-secondary);
+  font-size: 12px;
+  line-height: 1.7;
+}
+
+.contact-card-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  margin-top: 13px;
+  color: var(--accent);
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.contact-card-arrow {
+  flex-shrink: 0;
+  color: var(--text-muted, var(--text-secondary));
+  transition:
+    color 0.3s ease,
+    transform 0.3s ease;
+}
+
+.contact-card:hover .contact-card-arrow {
+  color: var(--accent);
+  transform: translate(3px, -3px);
+}
+
+.contact-bottom {
+  display: flex;
+  align-items: center;
+  gap: 17px;
+  margin-top: 75px;
+  padding: 27px 30px;
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  background: var(--bg-card);
+}
+
+.contact-bottom-icon {
+  display: flex;
+  flex-shrink: 0;
+  align-items: center;
+  justify-content: center;
+  width: 45px;
+  height: 45px;
+  border-radius: 10px;
+  background: rgba(79, 124, 255, 0.1);
+  color: var(--accent);
+}
+
+.contact-bottom h4 {
+  color: var(--text-primary);
+  font-family: 'Manrope', sans-serif;
+  font-size: 14px;
+}
+
+.contact-bottom p {
+  margin-top: 5px;
+  color: var(--text-secondary);
+  font-size: 12px;
+  line-height: 1.7;
+}
+
+/* Responsive */
+
+@media (max-width: 900px) {
+  .contact-content {
+    grid-template-columns: 1fr;
+    gap: 45px;
+  }
+
+  .contact-heading {
+    margin-bottom: 45px;
+  }
+
+  .contact-message {
+    padding-top: 0;
+  }
+}
+
+@media (max-width: 600px) {
+  .contact-heading > p {
+    font-size: 14px;
+  }
+
+  .contact-card {
+    gap: 13px;
+    padding: 18px;
+  }
+
+  .contact-card-icon {
+    width: 40px;
+    height: 40px;
+  }
+
+  .contact-card-content > p {
+    max-width: 230px;
+  }
+
+  .contact-bottom {
+    align-items: flex-start;
+    gap: 13px;
+    margin-top: 45px;
+    padding: 20px;
+  }
+
+  .contact-bottom-icon {
+    width: 40px;
+    height: 40px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .contact-card,
+  .contact-card-arrow {
+    transition: none;
+  }
+}
