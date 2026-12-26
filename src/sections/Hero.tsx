@@ -59,7 +59,7 @@ function Hero() {
           </div>
 
           <a
-            href="/resume.pdf"
+            href={`${import.meta.env.BASE_URL}resume.pdf`}
             className="hero-resume-link"
             download="James-Joshua-Chika-CV.pdf"
           >
@@ -100,7 +100,7 @@ function Hero() {
 
           <div className="portrait-frame">
             <img
-              src="/images/james-joshua.jpg"
+              src={`${import.meta.env.BASE_URL}images/james-joshua.jpg`}
               alt="James Joshua Chika"
               className="hero-portrait"
             />
