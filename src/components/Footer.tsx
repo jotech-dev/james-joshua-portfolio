@@ -3,6 +3,7 @@ import {
   Code,
   Send,
   MessageCircle,
+  Mail,
   ArrowUp,
   ArrowUpRight,
 } from 'lucide-react';
@@ -14,7 +15,6 @@ const footerLinks = [
   { label: 'About', href: '#about' },
   { label: 'Expertise', href: '#expertise' },
   { label: 'Projects', href: '#projects' },
-  { label: 'Experience', href: '#experience' },
   { label: 'Contact', href: '#contact' },
 ];
 
@@ -67,6 +67,13 @@ function Footer() {
                 aria-label="WhatsApp"
               >
                 <MessageCircle size={18} />
+              </a>
+
+              <a
+                href="mailto:talktojotech24@gmail.com"
+                aria-label="Email"
+              >
+                <Mail size={18} />
               </a>
             </div>
           </div>

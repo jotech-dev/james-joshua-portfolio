@@ -64,7 +64,7 @@ function Expertise() {
       <div className="container">
         <div className="expertise-header">
           <div>
-            <span className="section-label">02 — TECHNICAL EXPERTISE</span>
+            <span className="section-label">TECHNICAL EXPERTISE</span>
             <h2 className="section-heading">
               Skills built through
               <br />
@@ -112,14 +112,6 @@ function Expertise() {
           })}
         </div>
 
-        <div className="expertise-note">
-          <span className="expertise-note-indicator" />
-          <p>
-            My approach to engineering is continuous improvement:
-            learn the fundamentals, build practical solutions and
-            keep refining the process.
-          </p>
-        </div>
       </div>
     </section>
   );

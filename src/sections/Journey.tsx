@@ -13,7 +13,7 @@ function Journey() {
       <div className="container">
         <div className="journey-heading">
           <span className="section-label">
-            05 — EXPERIENCE & EDUCATION
+            EXPERIENCE & EDUCATION
           </span>
 
           <h2 className="section-heading">

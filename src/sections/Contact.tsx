@@ -31,6 +31,13 @@ const contactMethods = [
     label: 'Chat on WhatsApp',
     href: 'https://wa.me/2349124405220',
   },
+  {
+    icon: Mail,
+    title: 'Email',
+    description: 'Reach out for collaborations and enquiries.',
+    label: 'Send an Email',
+    href: 'mailto:talktojotech24@gmail.com',
+  },
 ];
 
 function Contact() {
@@ -39,7 +46,7 @@ function Contact() {
       <div className="container">
         <div className="contact-heading">
           <span className="section-label">
-            06 — GET IN TOUCH
+            GET IN TOUCH
           </span>
 
           <h2 className="section-heading">
@@ -49,16 +56,15 @@ function Contact() {
           </h2>
 
           <p>
-            I'm always open to meaningful conversations,
-            collaboration, learning opportunities and
-            interesting technology projects.
+            I'm open to meaningful conversations, collaborations,
+            learning opportunities and interesting technology projects.
           </p>
         </div>
 
         <div className="contact-content">
           <div className="contact-message">
             <span className="contact-eyebrow">
-              LET'S BUILD SOMETHING MEANINGFUL
+              LET'S MAKE IT HAPPEN
             </span>
 
             <h3>
@@ -68,8 +74,8 @@ function Contact() {
             </h3>
 
             <p>
-              Whether you're interested in working together,
-              discussing technology or simply connecting,
+              Whether you're building something interesting,
+              exploring an opportunity or simply want to connect,
               I'd be glad to hear from you.
             </p>
 
@@ -112,20 +118,6 @@ function Contact() {
                 </a>
               );
             })}
-          </div>
-        </div>
-
-        <div className="contact-bottom">
-          <div className="contact-bottom-icon">
-            <Mail size={20} />
-          </div>
-
-          <div>
-            <h4>Let's make something worthwhile.</h4>
-            <p>
-              Build with purpose. Engineer with curiosity.
-              Create with impact.
-            </p>
           </div>
         </div>
       </div>

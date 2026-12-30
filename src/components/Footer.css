@@ -51,6 +51,7 @@
 .footer-socials {
   display: flex;
   align-items: center;
+  flex-wrap: wrap;
   gap: 11px;
   margin-top: 24px;
 }
@@ -165,6 +166,11 @@
 
 .footer-back-top:hover {
   color: var(--accent);
+}
+
+.footer a:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 4px;
 }
 
 /* Responsive */
