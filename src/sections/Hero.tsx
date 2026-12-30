@@ -3,9 +3,11 @@ import {
   ArrowRight,
   ArrowUpRight,
   Send,
-  Code,
+  Github,
   Download,
   Sparkles,
+  MessageCircle,
+  Mail,
 } from 'lucide-react';
 
 import './Hero.css';
@@ -14,8 +16,8 @@ function Hero() {
   return (
     <section className="hero" id="home">
       <div className="hero-background-glow"></div>
-      <div className="hero-container">
 
+      <div className="hero-container">
         {/* LEFT CONTENT */}
         <div className="hero-content">
 
@@ -67,6 +69,7 @@ function Hero() {
             Download my CV
           </a>
 
+          {/* SOCIAL & CONTACT LINKS */}
           <div className="hero-socials">
             <span>FIND ME ONLINE</span>
 
@@ -74,19 +77,39 @@ function Hero() {
               <a
                 href="https://github.com/jotech-dev"
                 target="_blank"
-                rel="noreferrer"
+                rel="noopener noreferrer"
                 aria-label="GitHub"
+                title="GitHub"
               >
-                <Code size={19} />
+                <Github size={19} />
               </a>
 
               <a
                 href="https://t.me/Jotechdev"
                 target="_blank"
-                rel="noreferrer"
+                rel="noopener noreferrer"
                 aria-label="Telegram"
+                title="Telegram"
               >
                 <Send size={18} />
+              </a>
+
+              <a
+                href="https://wa.me/2349124405220"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="WhatsApp"
+                title="WhatsApp"
+              >
+                <MessageCircle size={19} />
+              </a>
+
+              <a
+                href="mailto:talktojotech24@gmail.com"
+                aria-label="Email"
+                title="Email"
+              >
+                <Mail size={19} />
               </a>
             </div>
           </div>
@@ -132,7 +155,6 @@ function Hero() {
           </div>
 
         </div>
-
       </div>
 
       <div className="hero-bottom">
