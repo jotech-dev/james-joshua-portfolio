@@ -10,6 +10,26 @@
   isolation: isolate;
 }
 
+/* AMBIENT LIME GLOW */
+
+.about::after {
+  content: "";
+  position: absolute;
+  top: 10%;
+  left: -15%;
+  width: 420px;
+  height: 420px;
+  background: radial-gradient(
+    circle,
+    rgba(183, 227, 75, 0.055) 0%,
+    rgba(183, 227, 75, 0.02) 42%,
+    transparent 100%
+  );
+  filter: blur(55px);
+  pointer-events: none;
+  z-index: -1;
+}
+
 .about::before {
   content: "JJ";
   position: absolute;
@@ -163,7 +183,7 @@
   flex-shrink: 0;
   border-radius: 50%;
   background: var(--accent);
-  box-shadow: 0 0 14px rgba(79, 124, 255, 0.6);
+  box-shadow: 0 0 14px rgba(183, 227, 75, 0.45);
   animation: aboutPulse 2s ease-in-out infinite;
   animation-play-state: paused;
 }
@@ -286,12 +306,12 @@
 @keyframes aboutPulse {
   0%, 100% {
     opacity: 1;
-    box-shadow: 0 0 14px rgba(79, 124, 255, 0.6);
+    box-shadow: 0 0 14px rgba(183, 227, 75, 0.45);
   }
 
   50% {
     opacity: 0.45;
-    box-shadow: 0 0 4px rgba(79, 124, 255, 0.2);
+    box-shadow: 0 0 4px rgba(183, 227, 75, 0.15);
   }
 }
 

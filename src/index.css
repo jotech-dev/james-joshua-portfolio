@@ -8,18 +8,32 @@
 :root {
   font-family: 'DM Sans', sans-serif;
 
+  /* BACKGROUNDS */
   --bg-primary: #080c16;
   --bg-secondary: #0b101b;
   --bg-card: #111827;
   --bg-card-hover: #151f30;
 
-  --accent: #4f7cff;
-  --accent-hover: #6b91ff;
+  /* SIGNATURE ACCENT */
+  --accent: #b7e34b;
+  --accent-hover: #c6ed72;
+  --accent-contrast: #080c16;
 
+  /* AMBIENT GLOW */
+  --accent-glow-soft: rgba(183, 227, 75, 0.06);
+  --accent-glow-medium: rgba(183, 227, 75, 0.10);
+  --accent-glow-strong: rgba(183, 227, 75, 0.16);
+
+  /* LEGACY BLUE — RESERVED FOR EXISTING DETAILS */
+  --accent-blue: #4f7cff;
+  --accent-blue-hover: #6b91ff;
+
+  /* TYPOGRAPHY */
   --text-primary: #f5f7fc;
   --text-secondary: #a0a9ba;
   --text-muted: #697589;
 
+  /* STRUCTURE */
   --border: #202a3a;
 
   --font-heading: 'Manrope', sans-serif;
@@ -169,7 +183,7 @@ p {
 
 .btn-primary {
   background: var(--accent);
-  color: white;
+  color: var(--accent-contrast);
 }
 
 .btn-primary:hover {
@@ -199,7 +213,7 @@ p {
 
 ::selection {
   background: var(--accent);
-  color: white;
+  color: var(--accent-contrast);
 }
 
 /* =================================
