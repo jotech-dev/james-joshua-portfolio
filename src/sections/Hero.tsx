@@ -3,7 +3,7 @@ import {
   ArrowRight,
   ArrowUpRight,
   Send,
-  Github,
+  Code,
   Download,
   Sparkles,
   MessageCircle,
@@ -81,7 +81,7 @@ function Hero() {
                 aria-label="GitHub"
                 title="GitHub"
               >
-                <Github size={19} />
+                <Code size={19} />
               </a>
 
               <a
@@ -119,7 +119,7 @@ function Hero() {
         {/* RIGHT PORTRAIT */}
         <div className="hero-visual">
 
-          <div className="portrait-number">01 / INTRODUCTION</div>
+          <div className="portrait-number">INTRODUCTION</div>
 
           <div className="portrait-frame">
             <img
