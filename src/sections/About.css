@@ -66,9 +66,9 @@
 
 .about-layout {
   display: grid;
-  grid-template-columns: minmax(0, 1.15fr) minmax(0, 0.85fr);
+  grid-template-columns: minmax(0, 1.25fr) minmax(0, 0.75fr);
   align-items: center;
-  gap: 65px;
+  gap: 48px;
 }
 
 .about-heading-wrap {
@@ -105,7 +105,7 @@
   max-width: 100%;
   color: var(--text-primary);
   font-family: var(--font-heading);
-  font-size: clamp(3.3rem, 6.1vw, 5.6rem);
+  font-size: clamp(3.1rem, 5.2vw, 4.8rem);
   font-weight: 800;
   line-height: 1.08;
   letter-spacing: -0.075em;
@@ -317,7 +317,7 @@
 
 /* TABLET */
 
-@media (max-width: 900px) {
+@media (max-width: 1050px) {
   .about-layout {
     grid-template-columns: minmax(0, 1fr);
     gap: 45px;
