@@ -1,10 +1,6 @@
 
 import {
   ArrowUpRight,
-  CalendarDays,
-  Layers3,
-  Shirt,
-  ShoppingBasket,
 } from 'lucide-react';
 
 import './Projects.css';
@@ -12,6 +8,7 @@ import './Projects.css';
 const projects = [
   {
     name: 'ORBIT',
+    image: 'orbit.webp',
     description:
       'An integrated business management platform bringing essential business operations into one connected workspace.',
     technologies: [
@@ -25,11 +22,10 @@ const projects = [
     statusType: 'development',
     link: 'https://github.com/jotech-dev/ORBIT',
     linkLabel: 'View Repository',
-    icon: Layers3,
-    thumbnailClass: 'orbit-thumbnail',
   },
   {
     name: 'BOOKEASY',
+    image: 'bookeasy.webp',
     description:
       'An appointment-booking platform helping service businesses manage services, availability and customer bookings.',
     technologies: [
@@ -43,11 +39,10 @@ const projects = [
     statusType: 'development',
     link: 'https://github.com/jotech-dev/BOOKEASY',
     linkLabel: 'View Repository',
-    icon: CalendarDays,
-    thumbnailClass: 'bookeasy-thumbnail',
   },
   {
     name: 'VELORA',
+    image: 'velora.webp',
     description:
       'A fashion e-commerce experience designed to showcase clothing collections and make online shopping simple.',
     technologies: ['HTML', 'CSS', 'JavaScript'],
@@ -55,11 +50,10 @@ const projects = [
     statusType: 'development',
     link: 'https://jotech-dev.github.io/velora-fashion-website/',
     linkLabel: 'View Project',
-    icon: Shirt,
-    thumbnailClass: 'velora-thumbnail',
   },
   {
     name: 'NEXORA MART',
+    image: 'nexora.webp',
     description:
       'An online supermarket experience for browsing everyday products and shopping through a responsive interface.',
     technologies: ['HTML', 'CSS', 'JavaScript'],
@@ -67,8 +61,6 @@ const projects = [
     statusType: 'live',
     link: 'https://jotech-dev.github.io/nexora-mart/',
     linkLabel: 'View Project',
-    icon: ShoppingBasket,
-    thumbnailClass: 'nexora-thumbnail',
   },
 ];
 
@@ -97,60 +89,52 @@ function Projects() {
         </div>
 
         <div className="projects-grid">
-          {projects.map((project) => {
-            const Icon = project.icon;
+          {projects.map((project) => (
+            <article className="project-card" key={project.name}>
+              <div className="project-thumbnail">
+                <img
+                  src={`${import.meta.env.BASE_URL}images/projects/${project.image}`}
+                  alt={`${project.name} project preview`}
+                  loading="lazy"
+                />
+              </div>
 
-            return (
-              <article className="project-card" key={project.name}>
-                <div
-                  className={`project-thumbnail ${project.thumbnailClass}`}
-                  aria-hidden="true"
-                >
-                  <div className="thumbnail-decoration thumbnail-decoration-one" />
-                  <div className="thumbnail-decoration thumbnail-decoration-two" />
+              <div className="project-content">
+                <div className="project-content-top">
+                  <h3>{project.name}</h3>
 
-                  <div className="thumbnail-icon">
-                    <Icon size={38} strokeWidth={1.5} />
-                  </div>
-                </div>
-
-                <div className="project-content">
-                  <div className="project-content-top">
-                    <h3>{project.name}</h3>
-
-                    <span
-                      className={`project-status ${project.statusType}`}
-                    >
-                      <span className="project-status-dot" />
-                      {project.status}
-                    </span>
-                  </div>
-
-                  <p className="project-description">
-                    {project.description}
-                  </p>
-
-                  <div className="project-technologies">
-                    {project.technologies.map((technology) => (
-                      <span key={technology}>
-                        {technology}
-                      </span>
-                    ))}
-                  </div>
-
-                  <a
-                    href={project.link}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="project-visit-link"
+                  <span
+                    className={`project-status ${project.statusType}`}
                   >
-                    {project.linkLabel}
-                    <ArrowUpRight size={17} />
-                  </a>
+                    <span className="project-status-dot" />
+                    {project.status}
+                  </span>
                 </div>
-              </article>
-            );
-          })}
+
+                <p className="project-description">
+                  {project.description}
+                </p>
+
+                <div className="project-technologies">
+                  {project.technologies.map((technology) => (
+                    <span key={technology}>
+                      {technology}
+                    </span>
+                  ))}
+                </div>
+
+                <a
+                  href={project.link}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="project-visit-link"
+                >
+                  {project.linkLabel}
+                  <ArrowUpRight size={17} />
+                </a>
+              </div>
+            </article>
+          ))}
         </div>
 
         <div className="projects-footer">
